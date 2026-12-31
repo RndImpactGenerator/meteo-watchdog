@@ -28,6 +28,7 @@
 </p>
 
 ## Руководство
+manual.html доступно здесь в папке data
 
 <p align="center">
   <img src="images/manual_vebpanel.jpg" width="600" alt="Руководство">
