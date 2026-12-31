@@ -28,7 +28,7 @@
 </p>
 
 ## Руководство
-manual.html доступно здесь в папке data
+- Хранит `/help` — [руководство пользователя](data/manual.html) (`data/manual.html`).
 
 <p align="center">
   <img src="images/manual_vebpanel.jpg" width="600" alt="Руководство">
