@@ -51,7 +51,7 @@
 2. Плата: **NodeMCU 1.0 (ESP-12E Module)** или любая совместимая с ESP8266.
 3. Установить библиотеки: `ESP8266WiFi`, `ESP8266WebServer`, `NTPClient`, `Adafruit BME280 Library`, `Ticker`.
 4. Залить скетч (обычная загрузка).
-5. Залить LittleFS: `Ctrl+Shift+P` → **Upload LittleFS to Pico/ESP8266/ESP32** (нужно, чтобы работала страница `/help`).
+5. Залить LittleFS: `Ctrl+Shift+P` → **Upload LittleFS to Pico/ESP8266/ESP32** (нужно только чтобы работала страница `/help`).
 
 ## Лицензия
 
