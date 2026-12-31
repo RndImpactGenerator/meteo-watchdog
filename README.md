@@ -13,13 +13,13 @@
   <img src="images/photo.jpg" width="600" alt="Фото устройства">
 </p>
 <p align="center">
-  <img src="images/start_vebpanel" width="600" alt="Панель загрузки (режим точки доступа)">
+  <img src="images/start_vebpanel.jpg" width="600" alt="Панель загрузки (режим точки доступа)">
 </p>
 <p align="center">
-  <img src="images/main_vebpanel" width="600" alt="Основной экран">
+  <img src="images/main_vebpanel.jpg" width="600" alt="Основной экран">
 </p>
 <p align="center">
-  <img src="images/manual_vebpanel" width="600" alt="Руководство">
+  <img src="images/manual_vebpanel.jpg" width="600" alt="Руководство">
 </p>
 
 ## Пины (ESP8266)
